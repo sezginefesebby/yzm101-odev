@@ -1,7 +1,7 @@
 # YZM101 - Ödev: Algoritma ve Dokümantasyon
 
-* **Öğrenci Adı Soyadı:** [Adınız Soyadınız]
-* **Öğrenci Numarası:** [Numaranız]
+* **Öğrenci Adı Soyadı:** Sezgin Efe Körcük
+* **Öğrenci Numarası:** ---
 * **Seçilen Senaryo:** Senaryo B (Öğrenci Not Değerlendirme)
 
 ## 1. Problem Tanımı ve Süreç
