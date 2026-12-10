@@ -20,6 +20,8 @@ DEĞİLSE EĞER (ort < 85) İSE: Ekrana "Geçti - Harf Notu: BB" yazdır
 DEĞİLSE: Ekrana "Geçti - Harf Notu: AA" yazdır
 BİTİR
 ```
+## 3. Akış Şeması (Flowchart)
+
 
 ## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
 * **Akış Şeması Aracı:** draw.io (app.diagrams.net) / Python Diyagram Üretici
