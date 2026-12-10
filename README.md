@@ -22,8 +22,8 @@ BİTİR
 ![Akış Şeması](assets/flowchart.png)
 
 ## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
-* **Akış Şeması Aracı:** draw.io (app.diagrams.net) / Python Diyagram Üretici
-* **Kısa Değerlendirme:** Harf notu aralıkları için ardışık karar yapılarını akış şemasında okunaklı şekilde hizalamak zordu.
+* **Araçlar:** draw.io
+* **Zor olan kısım:** Harf notu aralıkları için ardışık karar yapılarını akış şemasında okunaklı şekilde hizalamak zordu.
 
 ## 5. GitHub Depo Bağlantısı
 (https://github.com/sezginefesebby/yzm101-odev)
