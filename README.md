@@ -1,11 +1,9 @@
-# YZM101 - Ödev: Algoritma ve Dokümantasyon
-
-* **Öğrenci Adı Soyadı:** Sezgin Efe Körcük
-* **Öğrenci Numarası:** ---
-* **Seçilen Senaryo:** Senaryo B (Öğrenci Not Değerlendirme)
+# YZM101 ödev
+* **Öğrencinin Adı Soyadı:** Sezgin Efe Körcük
+* **Seçilen Senaryo:** Senaryo B - Öğrenci Not Değerlendirme
 
 ## 1. Problem Tanımı ve Süreç
-Bu sistem, öğrencinin vize ve final notlarını girdi olarak alarak %40 vize ve %60 final ağırlıklarıyla ortalamayı hesaplar. Ortalama 40'ın altındaysa "Kaldı", 40 ve üzerindeyse puan aralığına karşılık gelen harf notunu (CC, CB, BB, AA) çıktı olarak verir.
+Bu sistem öğrencinin vize ve final notlarını girdi olarak alıyorr %40 vize ve %60 final ağırlıklarıyla ortalamayı hesaplıyor. Ortalama 40'ın altındaysa "Kaldı", 40 ve üzerindeyse de puan aralığına karşılık gelen harf notunu (CC, CB, BB, AA) çıktı olarak veriyor.
 
 ## 2. Sözde Kod (Pseudocode)
 ```text
@@ -25,7 +23,7 @@ BİTİR
 
 ## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
 * **Akış Şeması Aracı:** draw.io (app.diagrams.net) / Python Diyagram Üretici
-* **Kısa Değerlendirme:** Harf notu aralıkları için ardışık karar yapılarını akış şemasında okunaklı şekilde hizalamak ve Markdown görsel bağlantı yolunu doğru bağlamak en dikkat gerektiren kısım oldu.
+* **Kısa Değerlendirme:** Harf notu aralıkları için ardışık karar yapılarını akış şemasında okunaklı şekilde hizalamak zordu.
 
 ## 5. GitHub Depo Bağlantısı
 (https://github.com/sezginefesebby/yzm101-odev)
