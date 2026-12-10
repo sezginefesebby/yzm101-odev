@@ -19,3 +19,7 @@ DEĞİLSE EĞER (ort < 75) İSE: Ekrana "Geçti - Harf Notu: CB" yazdır
 DEĞİLSE EĞER (ort < 85) İSE: Ekrana "Geçti - Harf Notu: BB" yazdır
 DEĞİLSE: Ekrana "Geçti - Harf Notu: AA" yazdır
 BİTİR
+
+## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
+* **Akış Şeması Aracı:** draw.io (app.diagrams.net) / Python Diyagram Üretici
+* **Kısa Değerlendirme:** Harf notu aralıkları için ardışık karar yapılarını akış şemasında okunaklı şekilde hizalamak ve Markdown görsel bağlantı yolunu doğru bağlamak en dikkat gerektiren kısım oldu.
