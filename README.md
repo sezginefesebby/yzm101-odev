@@ -11,11 +11,11 @@ BAŞLA
 GİRDİ: Kullanıcıdan vize ve final notlarını oku (vize, final)
 Ortalama hesapla: ort = (vize * 0.40) + (final * 0.60)
 Ortalama değerini ekrana yazdır
-EĞER (ort < 40) İSE: Ekrana "Kaldı (FF)" yazdır
-DEĞİLSE EĞER (ort < 60) İSE: Ekrana "Geçti - Harf Notu: CC" yazdır
-DEĞİLSE EĞER (ort < 75) İSE: Ekrana "Geçti - Harf Notu: CB" yazdır
-DEĞİLSE EĞER (ort < 85) İSE: Ekrana "Geçti - Harf Notu: BB" yazdır
-DEĞİLSE: Ekrana "Geçti - Harf Notu: AA" yazdır
+EĞER (ort < 40) İSE: Ekrana "Kaldı (FF)"
+DEĞİLSE EĞER (ort < 60) İSE: Ekrana "Geçti CC" yazdır
+DEĞİLSE EĞER (ort < 75) İSE: Ekrana "Geçti CB" yazdır
+DEĞİLSE EĞER (ort < 85) İSE: Ekrana "Geçti BB" yazdır
+DEĞİLSE: Ekrana "Geçti AA" yazdır
 BİTİR
 ```
 ## 3. Akış Şeması (Flowchart)
