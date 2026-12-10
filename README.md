@@ -3,7 +3,7 @@
 * **Seçilen Senaryo:** Senaryo B - Öğrenci Not Değerlendirme
 
 ## 1. Problem Tanımı ve Süreç
-Bu sistem öğrencinin vize ve final notlarını girdi olarak alıyorr %40 vize ve %60 final ağırlıklarıyla ortalamayı hesaplıyor. Ortalama 40'ın altındaysa "Kaldı", 40 ve üzerindeyse de puan aralığına karşılık gelen harf notunu (CC, CB, BB, AA) çıktı olarak veriyor.
+Bu sistem öğrencinin vize ve final notlarını girdi olarak alıyor %40 vize ve %60 final ağırlıklarıyla ortalamayı hesaplıyor. Ortalama 40'ın altındaysa "Kaldı", 40 ve üzerindeyse de puan aralığına karşılık gelen harf notunu (CC, CB, BB, AA) çıktı olarak veriyor.
 
 ## 2. Sözde Kod (Pseudocode)
 ```text
@@ -26,4 +26,4 @@ BİTİR
 * **Zor olan kısım:** Harf notu aralıkları için ardışık karar yapılarını akış şemasında okunaklı şekilde hizalamak zordu.
 
 ## 5. GitHub Depo Bağlantısı
-(https://github.com/sezginefesebby/yzm101-odev)
+https://github.com/sezginefesebby/yzm101-odev
