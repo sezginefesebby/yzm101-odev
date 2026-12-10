@@ -21,7 +21,7 @@ DEĞİLSE: Ekrana "Geçti - Harf Notu: AA" yazdır
 BİTİR
 ```
 ## 3. Akış Şeması (Flowchart)
-
+![Akış Şeması](assets/flowchart.png)
 
 ## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
 * **Akış Şeması Aracı:** draw.io (app.diagrams.net) / Python Diyagram Üretici
